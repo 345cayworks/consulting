@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cayworks — Business &amp; Technology Consulting</title>
+  <meta name="description" content="Cayworks helps growing companies streamline operations, modernize technology, and turn strategy into measurable results." />
+  <meta property="og:title" content="Cayworks — Business &amp; Technology Consulting" />
+  <meta property="og:description" content="Practical consulting for operations, technology, and growth." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230b5fff%22/><text x=%2250%22 y=%2268%22 font-size=%2256%22 font-family=%22Arial%22 font-weight=%22bold%22 fill=%22white%22 text-anchor=%22middle%22>C</text></svg>" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <span class="brand-mark">C</span>
+        <span class="brand-name">Cayworks</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-small">Book a call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Business &amp; Technology Consulting</p>
+        <h1>Turn strategy into results that actually ship.</h1>
+        <p class="lead">
+          Cayworks partners with growing companies to streamline operations,
+          modernize technology, and execute the changes that move the numbers —
+          without the bloated retainers.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn">Book a free intro call</a>
+          <a href="#services" class="btn btn-ghost">See how we help</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>15+ yrs</strong><span>combined experience</span></li>
+          <li><strong>Fixed scope</strong><span>clear deliverables</span></li>
+          <li><strong>Hands-on</strong><span>we help you execute</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <p class="eyebrow center">What we do</p>
+        <h2 class="center">Focused engagements, measurable outcomes</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon">⚙️</div>
+            <h3>Operations &amp; Process</h3>
+            <p>Map your workflows, cut the busywork, and put systems in place so the business runs without heroics.</p>
+            <p class="card-outcome">Outcome: fewer manual steps, faster delivery.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">💻</div>
+            <h3>Technology &amp; Automation</h3>
+            <p>Choose the right tools, integrate what you already use, and automate the repetitive work that drains your team.</p>
+            <p class="card-outcome">Outcome: a stack that scales with you.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📈</div>
+            <h3>Strategy &amp; Growth</h3>
+            <p>Translate goals into a prioritized roadmap, with the metrics and accountability to keep it on track.</p>
+            <p class="card-outcome">Outcome: clear plan, real momentum.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About Cayworks</p>
+          <h2>Practical consulting, built around your team.</h2>
+          <p>
+            We're not here to hand you a slide deck and disappear. Cayworks works
+            shoulder-to-shoulder with founders and operators to diagnose what's
+            slowing you down, design a pragmatic fix, and stay until it's working.
+          </p>
+          <p>
+            Every engagement starts with a clear scope and ends with something you
+            can point to — a process that runs, a system that's live, a plan your
+            team is executing.
+          </p>
+          <a href="#contact" class="btn">Start a conversation</a>
+        </div>
+        <ul class="about-points">
+          <li><strong>Fixed, transparent scope.</strong> You know the deliverables and the cost up front.</li>
+          <li><strong>Senior attention.</strong> You work directly with the person doing the work.</li>
+          <li><strong>Knowledge transfer.</strong> Your team owns it after we leave.</li>
+          <li><strong>Bias to action.</strong> Shipping beats perfect documentation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Get in touch</p>
+          <h2>Let's find the fastest win.</h2>
+          <p>
+            Tell us a bit about what you're working on and we'll set up a free
+            30-minute intro call to see if we're a fit.
+          </p>
+          <p class="contact-direct">
+            Prefer email? <a href="mailto:info@cayworks.com">info@cayworks.com</a>
+          </p>
+        </div>
+
+        <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="contact-form">
+          <input type="hidden" name="form-name" value="contact" />
+          <p class="hidden">
+            <label>Don't fill this out: <input name="bot-field" /></label>
+          </p>
+          <label>
+            Name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Company
+            <input type="text" name="company" />
+          </label>
+          <label>
+            What can we help with?
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-full">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="brand">
+        <span class="brand-mark">C</span>
+        <span class="brand-name">Cayworks</span>
+      </span>
+      <p>&copy; <span id="year"></span> Cayworks. All rights reserved.</p>
+      <a href="mailto:info@cayworks.com">info@cayworks.com</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
