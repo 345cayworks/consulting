@@ -36,3 +36,21 @@ Point your domain (e.g. via GoDaddy) at the Netlify site once deployed.
 
 Content lives in `index.html`. Update copy in the hero, services cards,
 about points, and contact section as the offering evolves.
+
+## AI tooling (Claude Code)
+
+This repo is wired for the [21st.dev Magic](https://21st.dev/magic) MCP
+server via `.mcp.json` (project scope). Magic generates and refines UI
+components from natural language and pairs with the bundled
+`ui-ux-pro-max` skill in `.claude/skills/`.
+
+To enable it:
+
+1. Get an API key at <https://21st.dev/magic/console>.
+2. Provide the key as `MAGIC_API_KEY` — either `cp .env.example .env` and
+   fill it in, or export it in your shell / environment config. The key is
+   **never** committed (`.env` is gitignored; `.mcp.json` only references
+   `${MAGIC_API_KEY}`).
+3. Open the project in Claude Code and approve the `magic` server when
+   prompted; check status with `/mcp`. Invoke it with `/ui` (e.g.
+   `/ui a glassmorphic pricing card`).
