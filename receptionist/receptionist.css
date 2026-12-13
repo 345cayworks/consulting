@@ -1,0 +1,87 @@
+/* Cayworks AI Receptionist page. Extends ../styles.css; scoped to .rcp-page */
+.rcp-page {
+  --navy: #071a33;
+  --navy-2: #0b2a5c;
+  --blue-soft: #e8f0ff;
+  --green: #0f7a4d;
+}
+.skip-link { position: absolute; left: -9999px; top: 8px; background: #fff; color: var(--ink); padding: 10px 14px; border-radius: 8px; z-index: 100; }
+.skip-link:focus { left: 8px; }
+.rcp-page a:focus-visible, .rcp-page summary:focus-visible { outline: 3px solid #f5b342; outline-offset: 3px; border-radius: 6px; }
+.rcp-page .btn { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; }
+.ico { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Hero */
+.rcp-hero { background: radial-gradient(900px 420px at 85% -10%, rgba(11,95,255,.45), transparent 60%), linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; padding: clamp(56px, 8vw, 96px) 0 clamp(52px, 7vw, 84px); }
+.rcp-hero .hero-inner { max-width: 760px; }
+.rcp-hero h1 { color: #fff; text-wrap: balance; }
+.rcp-hero .eyebrow { color: #9cc0ff; }
+.rcp-hero .lead { color: #d3def0; }
+.rcp-hero .hero-actions { margin: 28px 0 14px; }
+.btn-white { background: #fff; color: var(--navy); border-color: #fff; font-size: 1.08rem; }
+.btn-white:hover { background: #e8f0ff; border-color: #e8f0ff; color: var(--navy); }
+.rcp-hero .btn-light { color: #fff; border-color: rgba(255,255,255,.55); background: transparent; }
+.rcp-hero .btn-light:hover { background: rgba(255,255,255,.1); border-color: #fff; color: #fff; }
+.hero-note { font-size: .9rem; color: #b7c8e4; margin: 0; max-width: 560px; }
+.demo-types { list-style: none; padding: 0; margin: 26px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.demo-types li { border: 1px solid rgba(255,255,255,.28); color: #e6eefb; padding: 6px 14px; border-radius: 999px; font-size: .9rem; }
+
+/* Feature cards */
+.rcp-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.rcp-cards .card { box-shadow: none; }
+.rcp-cards .card:hover { transform: none; box-shadow: var(--shadow); }
+.rcp-cards .ico-wrap { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--blue-soft); color: var(--blue); margin-bottom: 14px; }
+.rcp-cards h3 { margin-bottom: .35em; }
+.rcp-cards p { margin: 0; }
+
+/* Steps */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; list-style: none; padding: 0; margin: 0; counter-reset: step; }
+.steps li { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+.steps li::before { counter-increment: step; content: counter(step); display: grid; place-items: center; width: 34px; height: 34px; margin-bottom: 14px; background: var(--blue); color: #fff; font-weight: 800; border-radius: 50%; }
+.steps strong { display: block; color: var(--ink); font-size: 1.05rem; margin-bottom: 4px; }
+.steps span { color: var(--slate); font-size: .97rem; }
+
+/* Pricing */
+.plans { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; max-width: 860px; margin: 0 auto; }
+.plan { display: flex; flex-direction: column; }
+.plan .tag { align-self: flex-start; background: var(--blue-soft); color: var(--blue-dark); font-weight: 600; font-size: .8rem; padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
+.plan .price { font-size: 2.6rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; color: var(--ink); font-variant-numeric: tabular-nums; }
+.plan .price small { font-size: .95rem; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+.ticks { list-style: none; padding: 0; margin: 20px 0 24px; display: grid; gap: 10px; flex: 1; align-content: start; }
+.ticks li { position: relative; padding-left: 26px; color: var(--slate); font-size: .97rem; }
+.ticks li::before { content: ""; position: absolute; left: 0; top: .5em; width: 10px; height: 10px; border-radius: 50%; background: var(--blue); }
+.plan .btn { text-align: center; }
+.pilot { max-width: 860px; margin: 24px auto 0; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.pilot .card { box-shadow: none; background: var(--blue-soft); border-color: #cfe0ff; }
+.pilot .card:hover { transform: none; box-shadow: none; }
+.pilot h3 { margin-bottom: .3em; }
+.pilot p { margin: 0; color: var(--ink); }
+
+/* Chips */
+.chips { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 0 0 8px; }
+.chips li { background: var(--bg); border: 1px solid var(--border); color: var(--ink); padding: 9px 16px; border-radius: 999px; font-weight: 500; font-size: .95rem; }
+.downloads { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+
+/* FAQ */
+.faq { max-width: 760px; margin: 0 auto; display: grid; gap: 12px; }
+.faq details { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 0 20px; }
+.faq summary { cursor: pointer; font-weight: 600; color: var(--ink); padding: 16px 0; min-height: 44px; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-size: 1.4rem; line-height: 1; color: var(--blue); flex: none; }
+.faq details[open] summary::after { content: "\2013"; }
+.faq details p { margin: 0 0 16px; }
+
+/* Contact */
+.contact-card { display: grid; gap: 14px; }
+.contact-card h3, .contact-card p { margin: 0; }
+.contact-card .btn { text-align: center; }
+.form-note { font-size: .85rem; color: var(--muted); margin: 0; }
+.fine { font-size: .85rem; color: var(--muted); max-width: 860px; margin: 24px auto 0; text-align: center; }
+
+@media (max-width: 860px) {
+  .rcp-cards, .steps, .plans, .pilot { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn, .card { transition: none; }
+}
