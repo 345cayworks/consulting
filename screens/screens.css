@@ -1,0 +1,89 @@
+/* Cayworks Media - screens page. Extends ../styles.css; scoped to .screens-page */
+.screens-page {
+  --navy: #071a33;
+  --teal: #0c4a59;
+  --card-navy: #0c2340;
+  --amber: #f5b342;
+  --coral: #ff6b4a;
+}
+
+/* Hero */
+.sc-hero {
+  background: linear-gradient(180deg, var(--navy) 0%, var(--teal) 100%);
+  color: #fff;
+  padding: clamp(56px, 8vw, 96px) 0 clamp(48px, 7vw, 80px);
+  border-bottom: 4px solid var(--amber);
+}
+.sc-hero .hero-inner { max-width: 780px; }
+.sc-hero h1 { color: #fff; }
+.sc-hero .lead { color: #c9d8e2; }
+.sc-hero .eyebrow { color: var(--amber); }
+.sc-brand { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+.sc-brand svg { width: 72px; height: 64px; flex: none; }
+.sc-brand-name { font-weight: 800; font-size: 1.7rem; letter-spacing: 0.01em; line-height: 1; color: #fff; }
+.sc-brand-sub { display: block; color: var(--amber); font-weight: 700; font-size: 0.8rem; letter-spacing: 0.5em; margin-top: 7px; }
+
+.btn-amber { background: var(--amber); border-color: var(--amber); color: var(--navy); }
+.btn-amber:hover { background: #e3a02f; border-color: #e3a02f; color: var(--navy); }
+.btn-light { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.45); }
+.btn-light:hover { background: rgba(255, 255, 255, 0.1); border-color: #fff; color: #fff; }
+
+/* Options */
+.options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: stretch; }
+.options.options-4 { grid-template-columns: repeat(2, 1fr); }
+.option { display: flex; flex-direction: column; }
+.option h3 { margin-bottom: 0.25em; }
+.option .for { color: var(--muted); font-size: 0.92rem; margin-bottom: 1em; min-height: 2.9em; }
+.price { font-size: 2.5rem; font-weight: 800; letter-spacing: -0.03em; color: var(--ink); line-height: 1.1; }
+.price small { display: block; font-size: 0.9rem; font-weight: 500; line-height: 1.35; color: var(--muted); letter-spacing: 0; margin-top: 4px; min-height: 2.7em; }
+.ticks { list-style: none; padding: 0; margin: 20px 0 24px; display: grid; gap: 10px; flex: 1; align-content: start; }
+.ticks li { position: relative; padding-left: 26px; color: var(--slate); font-size: 0.97rem; }
+.ticks li::before {
+  content: "";
+  position: absolute; left: 0; top: 0.5em;
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--amber);
+}
+.option .btn { text-align: center; }
+.option-note { font-size: 0.85rem; color: var(--muted); margin: 14px 0 0; }
+
+/* Steps */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; list-style: none; padding: 0; margin: 0; counter-reset: step; }
+.steps li { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px 24px 22px; }
+.steps li::before {
+  counter-increment: step; content: counter(step);
+  display: grid; place-items: center;
+  width: 34px; height: 34px; margin-bottom: 14px;
+  background: var(--amber); color: var(--navy); font-weight: 800; border-radius: 50%;
+}
+.steps strong { display: block; color: var(--ink); font-size: 1.05rem; margin-bottom: 4px; }
+.steps span { color: var(--slate); font-size: 0.97rem; }
+
+/* Chips + notes */
+.chips { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 0 0 8px; }
+.chips li { background: var(--bg-alt); border: 1px solid var(--border); color: var(--ink); padding: 9px 16px; border-radius: 999px; font-weight: 500; font-size: 0.95rem; }
+.notes { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.notes li { position: relative; padding-left: 20px; color: var(--slate); font-size: 0.95rem; }
+.notes li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 7px; height: 7px; border-radius: 50%; background: var(--amber); }
+.downloads { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+
+/* Form extras */
+.contact-form select {
+  font: inherit; padding: 11px 13px; border: 1px solid var(--border);
+  border-radius: 10px; background: var(--bg); color: var(--ink);
+}
+.contact-form select:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(11, 95, 255, 0.15); }
+.form-note { font-size: 0.85rem; color: var(--muted); margin: 0; }
+
+/* Thanks page */
+.thanks { padding: clamp(80px, 12vw, 140px) 0; text-align: center; }
+.thanks .container { max-width: 640px; }
+
+@media (max-width: 860px) {
+  .options, .options.options-4, .steps { grid-template-columns: 1fr; }
+}
+
+/* Contact card (replaces the enquiry form) */
+.contact-card { display: grid; gap: 14px; }
+.contact-card h3, .contact-card p { margin: 0; }
+.contact-card .btn { text-align: center; }

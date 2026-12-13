@@ -10,6 +10,9 @@ No build step: plain HTML + CSS, ready to deploy on Netlify.
 | `index.html`  | Single-page site: hero, services, about, contact   |
 | `styles.css`  | All styling (responsive, no framework)             |
 | `netlify.toml`| Netlify deploy config + security headers           |
+| `privacy.html`| Privacy policy (also the policy URL our YouTube API app points at) |
+| `screens/`    | Cayworks Media screens offer page + rate card PDFs  |
+| `receptionist/`| AI receptionist one-pager page + PDF               |
 
 ## Local preview
 
@@ -21,6 +24,15 @@ python3 -m http.server 8000
 ```
 
 ## Deploy (Netlify)
+
+> **Keep this repo in step with production.** This site is git-linked to Netlify
+> (branch `main`, no build command, publish dir `.`), so a push here republishes
+> the whole site. In December 2026 the repo had fallen behind: `/screens/`,
+> `/receptionist/` and `/privacy` existed live but were never committed, having
+> been put up by manual CLI deploys. A git deploy at that point would have
+> rebuilt the site from four files and deleted them. If you ever deploy by hand,
+> commit the same files here afterwards.
+
 
 1. Connect this repo to a Netlify site.
 2. Build command: _(none)_ — publish directory: `.`

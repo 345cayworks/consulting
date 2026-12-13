@@ -162,6 +162,20 @@ a:hover { text-decoration: underline; }
 }
 .hidden { position: absolute; left: -9999px; }
 
+/* Cayworks Media promo band */
+.promo {
+  background: linear-gradient(180deg, #071a33 0%, #0c4a59 100%);
+  border-top: 4px solid #f5b342;
+  padding: clamp(40px, 6vw, 64px) 0;
+}
+.promo-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+.promo-inner > div { max-width: 640px; }
+.promo .eyebrow { color: #f5b342; }
+.promo h2 { color: #fff; margin-bottom: 0.4em; }
+.promo p { color: #c9d8e2; margin-bottom: 0; }
+.btn-amber { background: #f5b342; border-color: #f5b342; color: #071a33; }
+.btn-amber:hover { background: #e3a02f; border-color: #e3a02f; color: #071a33; }
+
 /* Footer */
 .site-footer { border-top: 1px solid var(--border); padding: 34px 0; background: var(--bg); }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; }
